@@ -1,0 +1,3049 @@
+<!--
+==========================================================================
+  Engineered by Studio Mogli — https://studiomogli.com
+  Project: TAXI UVITA 24HORAS & SHUTTLES
+==========================================================================
+-->
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Studio Mogli" />
+  <meta name="generator" content="Studio Mogli" />
+  <meta name="theme-color" content="#0E1A18" />
+
+  <title>Taxi Uvita 24 Horas &amp; Shuttles | 24/7 Private SUV &amp; 4x4 Transfers in Uvita, Costa Ballena</title>
+  <meta name="description" content="24/7 safe taxi and private shuttle service in Uvita, Costa Ballena. Modern SUV and 4x4 pickups for Nauyaca Waterfalls, Marino Ballena, SJO Airport, San José hotels, Dominical, Ojochal and Puerto Jiménez. Led by Fernando. 4.9★ Google rated. Quote on WhatsApp." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Taxi Uvita 24 Horas &amp; Shuttles | 24/7 Private Transfers" />
+  <meta property="og:description" content="24/7 safe taxi & private shuttles in Uvita, Costa Ballena. SUV + 4x4 fleet. 4.9★ on Google. Book directly on WhatsApp." />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_CR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Taxi Uvita 24 Horas &amp; Shuttles" />
+  <meta name="twitter:description" content="24/7 private SUV & 4x4 transfers in Uvita, Costa Ballena. Quote on WhatsApp." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       RESET & TOKENS
+       ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #0E1A18;
+      background: #F5F2EB;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; }
+    button { font-family: inherit; cursor: pointer; }
+    a { color: inherit; text-decoration: none; }
+    :focus-visible { outline: 2px solid #0F766E; outline-offset: 2px; }
+
+    :root {
+      --slate: #0E1A18;
+      --slate-soft: #162724;
+      --linen: #F5F2EB;
+      --white: #FFFFFF;
+      --border: #E5E0D5;
+      --border-soft: #EDE9E0;
+      --teal: #0F766E;
+      --teal-deep: #0B5A54;
+      --teal-soft: #E6F4F1;
+      --gold: #C88A1E;
+      --gold-soft: #F8EEDB;
+      --wa: #16A34A;
+      --wa-hover: #128A3E;
+      --text: #0E1A18;
+      --text-soft: rgba(14, 26, 24, 0.72);
+      --text-mute: rgba(14, 26, 24, 0.55);
+      --radius: 16px;
+      --radius-lg: 22px;
+      --shadow-card: 0 12px 32px -16px rgba(14, 26, 24, 0.14);
+      --shadow-hero: 0 30px 80px -28px rgba(14, 26, 24, 0.4);
+      --shadow-sheet: 0 30px 80px -20px rgba(14, 26, 24, 0.42);
+      --max: 1140px;
+    }
+
+    /* ============================================================
+       TYPOGRAPHY UTILITIES
+       ============================================================ */
+    .mono { font-family: 'Space Mono', ui-monospace, monospace; }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 0;
+    }
+    .h-display {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.08;
+      margin: 0;
+    }
+    .h-section {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      line-height: 1.12;
+      font-size: clamp(26px, 4.2vw, 40px);
+      margin: 8px 0 0;
+      color: var(--slate);
+    }
+    .lead {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--text-soft);
+      margin: 14px 0 0;
+    }
+
+    /* ============================================================
+       LAYOUT
+       ============================================================ */
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    @media (min-width: 640px) { .container { padding: 0 28px; } }
+
+    section { position: relative; }
+    .section-pad { padding: 64px 0; }
+    @media (min-width: 768px) { .section-pad { padding: 92px 0; } }
+
+    /* ============================================================
+       HEADER
+       ============================================================ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(14, 26, 24, 0.96);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .header-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 16px;
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    @media (min-width: 640px) {
+      .header-inner { padding: 0 28px; height: 76px; }
+    }
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex-shrink: 0;
+    }
+    .wordmark-main {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.04em;
+      color: #fff;
+      white-space: nowrap;
+    }
+    .wordmark-badge {
+      font-family: 'Space Mono', monospace;
+      font-weight: 700;
+      font-size: 10px;
+      letter-spacing: 0.06em;
+      color: #fff;
+      background: var(--teal);
+      padding: 3px 6px;
+      border-radius: 5px;
+      line-height: 1;
+    }
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--gold);
+      background: rgba(200, 138, 30, 0.12);
+      border: 1px solid rgba(200, 138, 30, 0.3);
+      padding: 4px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      animation: pulse 2s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+    @media (max-width: 420px) { .live-pill { display: none; } }
+
+    .nav-desktop {
+      display: none;
+      align-items: center;
+      gap: 26px;
+      margin-left: auto;
+      margin-right: 18px;
+    }
+    @media (min-width: 1024px) { .nav-desktop { display: flex; } }
+    .nav-desktop a {
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.78);
+      transition: color 0.2s;
+    }
+    .nav-desktop a:hover { color: var(--gold); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-btn {
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 5px 9px;
+      border: 0;
+      border-radius: 999px;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.72);
+      transition: all 0.18s;
+    }
+    .lang-btn.is-active {
+      background: var(--gold);
+      color: var(--slate);
+    }
+    .btn-wa-header {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--wa);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 999px;
+      transition: background 0.2s, transform 0.15s;
+      white-space: nowrap;
+    }
+    .btn-wa-header:hover { background: var(--wa-hover); }
+    .btn-wa-header:active { transform: scale(0.97); }
+    .btn-wa-header svg { width: 15px; height: 15px; flex-shrink: 0; }
+    .btn-wa-header span { display: none; }
+    @media (min-width: 560px) { .btn-wa-header span { display: inline; } }
+    @media (min-width: 640px) { .btn-wa-header { padding: 9px 15px; font-size: 13px; } }
+
+    /* ============================================================
+       HERO
+       ============================================================ */
+    .hero {
+      position: relative;
+      background: var(--slate);
+      overflow: hidden;
+      padding: 36px 0 48px;
+    }
+    @media (min-width: 768px) { .hero { padding: 60px 0 76px; } }
+    @media (min-width: 1024px) { .hero { padding: 76px 0 96px; } }
+
+    .hero-media {
+      position: absolute;
+      inset: -10px;
+      z-index: 0;
+      pointer-events: none;
+      -webkit-touch-callout: none;
+      user-select: none;
+    }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 40%;
+      pointer-events: none;
+      -webkit-user-drag: none;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(14, 26, 24, 0.82) 0%, rgba(14, 26, 24, 0.78) 45%, rgba(14, 26, 24, 0.92) 100%),
+        radial-gradient(ellipse at 20% 10%, rgba(15, 118, 110, 0.28), transparent 60%);
+    }
+    .hero-grain {
+      position: absolute;
+      inset: 0;
+      opacity: 0.4;
+      background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+      background-size: 3px 3px;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    @media (min-width: 1024px) {
+      .hero-grid { grid-template-columns: 1.15fr 1fr; gap: 48px; }
+    }
+
+    .authority-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(200, 138, 30, 0.42);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+      transition: all 0.2s;
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+    .authority-pill:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: var(--gold);
+    }
+    .authority-pill .stars {
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: -1px;
+    }
+    .authority-pill .sep { color: rgba(255, 255, 255, 0.4); }
+
+    .hero-h1 {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: clamp(30px, 6.6vw, 54px);
+      line-height: 1.06;
+      letter-spacing: -0.025em;
+      color: #fff;
+      margin: 0 0 18px;
+    }
+    .hero-h1 .accent {
+      color: var(--gold);
+      font-weight: 800;
+    }
+    .hero-sub {
+      font-size: 15px;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.82);
+      max-width: 540px;
+      margin: 0 0 22px;
+    }
+    @media (min-width: 640px) { .hero-sub { font-size: 17px; } }
+    .hero-sub strong { color: #fff; font-weight: 600; }
+
+    .hero-perks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.8);
+    }
+    .hero-perk {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .hero-perk::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       BOOKING CARD
+       ============================================================ */
+    .booking-card {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-hero);
+    }
+    @media (min-width: 640px) { .booking-card { padding: 26px; } }
+
+    .booking-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .booking-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 21px;
+      color: var(--slate);
+      margin: 2px 0 0;
+      letter-spacing: -0.01em;
+    }
+    .booking-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--teal);
+      background: var(--teal-soft);
+      padding: 5px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .booking-live .live-dot { background: var(--teal); }
+
+    /* Mode tabs */
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px;
+      margin-bottom: 18px;
+    }
+    .mode-tab {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.25;
+      padding: 9px 8px;
+      border: 0;
+      border-radius: 9px;
+      background: transparent;
+      color: var(--text-soft);
+      transition: all 0.2s;
+      text-align: center;
+    }
+    @media (min-width: 420px) { .mode-tab { font-size: 12px; } }
+    .mode-tab.is-active {
+      background: var(--teal);
+      color: #fff;
+      box-shadow: 0 4px 12px -4px rgba(15, 118, 110, 0.5);
+    }
+
+    /* Fields */
+    .field { margin-bottom: 12px; }
+    .field-label {
+      display: block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      margin-bottom: 6px;
+    }
+    .trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 13px;
+      text-align: left;
+      transition: all 0.18s;
+    }
+    .trigger:hover {
+      background: #fff;
+      border-color: var(--teal);
+    }
+    .trigger:active { transform: scale(0.995); }
+    .trigger-badge {
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      color: #fff;
+      background: var(--slate);
+      padding: 3px 6px;
+      border-radius: 5px;
+      line-height: 1;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .trigger-icon {
+      font-size: 14px;
+      flex-shrink: 0;
+      width: 18px;
+      text-align: center;
+    }
+    .trigger-text {
+      flex: 1;
+      min-width: 0;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--slate);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .trigger-text.is-placeholder { color: var(--text-mute); font-weight: 500; }
+    .chev {
+      width: 14px;
+      height: 14px;
+      color: var(--teal);
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+
+    /* WhatsApp CTA */
+    .btn-wa {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      width: 100%;
+      background: var(--wa);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px 18px;
+      border-radius: 12px;
+      border: 0;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 8px 22px -10px rgba(22, 163, 74, 0.65);
+    }
+    .btn-wa:hover { background: var(--wa-hover); }
+    .btn-wa:active { transform: scale(0.99); }
+    .btn-wa svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .booking-cta { margin-top: 6px; }
+    .booking-note {
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-mute);
+      margin: 10px 0 0;
+    }
+
+    /* ============================================================
+       NIGHT SAFETY STRIP
+       ============================================================ */
+    .night-strip {
+      background: var(--slate);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 14px 0;
+    }
+    .night-strip-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px 28px;
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.78);
+    }
+    .night-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .night-item .mono {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .night-item .dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--teal);
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       TRUST STRIP
+       ============================================================ */
+    .trust-section { padding: 40px 0 20px; }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 900px) { .trust-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
+    .trust-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .trust-card:hover { border-color: var(--teal); transform: translateY(-2px); }
+    .trust-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .trust-icon svg { width: 19px; height: 19px; }
+    .trust-icon.gold { background: var(--gold-soft); color: var(--gold); }
+    .trust-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--slate);
+      line-height: 1.25;
+      margin: 0;
+    }
+    .trust-desc {
+      font-size: 11px;
+      line-height: 1.45;
+      color: var(--text-soft);
+      margin: 4px 0 0;
+    }
+    @media (min-width: 640px) {
+      .trust-title { font-size: 14px; }
+      .trust-desc { font-size: 12px; }
+    }
+
+    /* ============================================================
+       SECTION HEADER
+       ============================================================ */
+    .sec-head { max-width: 640px; margin-bottom: 32px; }
+    .sec-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+
+    /* ============================================================
+       FLEET
+       ============================================================ */
+    .fleet-section { background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .fleet-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 820px) { .fleet-grid { grid-template-columns: 1fr 1fr; gap: 26px; } }
+    .fleet-card {
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .fleet-card:hover { transform: translateY(-3px); box-shadow: 0 22px 50px -22px rgba(14, 26, 24, 0.24); }
+    .fleet-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: var(--slate);
+      overflow: hidden;
+      -webkit-touch-callout: none;
+      user-select: none;
+    }
+    .fleet-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s;
+      -webkit-user-drag: none;
+      pointer-events: none;
+    }
+    .fleet-card:hover .fleet-media img { transform: scale(1.04); }
+    .fleet-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: #fff;
+      background: var(--teal);
+      padding: 4px 8px;
+      border-radius: 5px;
+      z-index: 2;
+    }
+    .fleet-tag.gold { background: var(--gold); color: var(--slate); }
+    .fleet-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
+    .fleet-model {
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+      text-transform: uppercase;
+      margin: 0;
+    }
+    .fleet-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 22px;
+      color: var(--slate);
+      margin: 4px 0 0;
+      letter-spacing: -0.01em;
+    }
+    .fleet-desc {
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--text-soft);
+      margin: 10px 0 0;
+    }
+    .fleet-specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .spec-chip {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--slate);
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 5px 9px;
+      border-radius: 7px;
+    }
+    .fleet-cta { margin-top: auto; padding-top: 18px; }
+    .btn-wa-sm {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      width: 100%;
+      background: var(--wa);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 11px 16px;
+      border-radius: 10px;
+      transition: background 0.2s;
+    }
+    .btn-wa-sm:hover { background: var(--wa-hover); }
+    .btn-wa-sm svg { width: 15px; height: 15px; }
+
+    /* ============================================================
+       ROUTES
+       ============================================================ */
+    .routes-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    @media (min-width: 720px) { .routes-grid { grid-template-columns: 1fr 1fr; gap: 22px; } }
+    .route-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    }
+    .route-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--teal);
+      box-shadow: 0 22px 50px -22px rgba(14, 26, 24, 0.22);
+    }
+    .route-media {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--slate);
+      -webkit-touch-callout: none;
+      user-select: none;
+    }
+    .route-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s;
+      -webkit-user-drag: none;
+      pointer-events: none;
+    }
+    .route-card:hover .route-media img { transform: scale(1.04); }
+    .route-media::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(14, 26, 24, 0.05) 0%, rgba(14, 26, 24, 0.55) 100%);
+      pointer-events: none;
+    }
+    .route-media.duotone::after {
+      background: linear-gradient(180deg, rgba(15, 118, 110, 0.35) 0%, rgba(14, 26, 24, 0.72) 100%);
+    }
+    .route-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: #fff;
+      background: rgba(14, 26, 24, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 4px 8px;
+      border-radius: 5px;
+      z-index: 2;
+      -webkit-backdrop-filter: blur(4px);
+      backdrop-filter: blur(4px);
+    }
+    .route-tag.gold { background: var(--gold); color: var(--slate); border-color: transparent; }
+    .route-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .route-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 19px;
+      line-height: 1.2;
+      color: var(--slate);
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+    .route-desc {
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--text-soft);
+      margin: 8px 0 0;
+    }
+    .route-cta { margin-top: auto; padding-top: 16px; }
+
+    /* Mosaic card for SJO + Hotel */
+    .route-mosaic {
+      position: relative;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 2px;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--slate);
+    }
+    .route-mosaic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      -webkit-user-drag: none;
+      pointer-events: none;
+    }
+    .route-mosaic::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(14, 26, 24, 0.05) 0%, rgba(14, 26, 24, 0.6) 100%);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .route-mosaic .route-tag { z-index: 2; }
+
+    /* ============================================================
+       HOST SPOTLIGHT
+       ============================================================ */
+    .host-section { background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .host-card {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-card);
+      background: var(--linen);
+    }
+    @media (min-width: 860px) { .host-card { grid-template-columns: 0.9fr 1.1fr; } }
+    .host-media {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: var(--slate);
+      -webkit-touch-callout: none;
+      user-select: none;
+    }
+    @media (min-width: 860px) { .host-media { aspect-ratio: auto; height: 100%; min-height: 440px; } }
+    .host-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      -webkit-user-drag: none;
+      pointer-events: none;
+    }
+    .host-media::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 55%, rgba(14, 26, 24, 0.78) 100%);
+      pointer-events: none;
+    }
+    .host-nameplate {
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 18px;
+      z-index: 2;
+      color: #fff;
+    }
+    .host-nameplate .mono {
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+    .host-nameplate h3 {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 24px;
+      margin: 4px 0 0;
+      letter-spacing: -0.01em;
+    }
+    .host-nameplate p {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.8);
+      margin: 3px 0 0;
+    }
+    .host-body { padding: 24px; display: flex; flex-direction: column; }
+    @media (min-width: 860px) { .host-body { padding: 34px 36px; } }
+    .host-body h2 {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: clamp(24px, 3.4vw, 32px);
+      color: var(--slate);
+      margin: 8px 0 0;
+      letter-spacing: -0.015em;
+      line-height: 1.14;
+    }
+    .host-body p {
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--text-soft);
+      margin: 12px 0 0;
+    }
+    .host-traits {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 20px 0 0;
+    }
+    @media (max-width: 420px) { .host-traits { grid-template-columns: 1fr; } }
+    .host-trait {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 11px;
+    }
+    .host-trait svg {
+      width: 16px;
+      height: 16px;
+      color: var(--teal);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .host-trait span {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--slate);
+      line-height: 1.4;
+    }
+    .host-cta { margin-top: 22px; }
+
+    /* ============================================================
+       REVIEWS
+       ============================================================ */
+    .reviews-head {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    @media (min-width: 760px) {
+      .reviews-head { flex-direction: row; align-items: flex-end; justify-content: space-between; }
+    }
+    .reviews-score {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .reviews-score .stars { color: var(--gold); font-size: 13px; letter-spacing: -1px; }
+    .reviews-score .mono {
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 760px) { .reviews-grid { grid-template-columns: 1fr 1fr; gap: 20px; } }
+    .review-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+    }
+    @media (min-width: 640px) { .review-card { padding: 28px; } }
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .review-stars { color: var(--gold); font-size: 14px; letter-spacing: -1px; }
+    .review-badge {
+      font-family: 'Space Mono', monospace;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+      background: var(--teal-soft);
+      padding: 4px 8px;
+      border-radius: 5px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .review-quote {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--slate);
+      margin: 0;
+      flex: 1;
+    }
+    @media (min-width: 640px) { .review-quote { font-size: 16px; } }
+    .review-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-soft);
+    }
+    .review-name {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--slate);
+      margin: 0;
+    }
+    .review-source {
+      font-size: 11px;
+      color: var(--text-mute);
+      margin: 2px 0 0;
+    }
+    .review-verify {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--teal);
+      white-space: nowrap;
+      transition: color 0.2s;
+    }
+    .review-verify:hover { color: var(--slate); }
+    .reviews-foot { text-align: center; margin-top: 28px; }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--slate);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 13px 24px;
+      border-radius: 11px;
+      transition: all 0.2s;
+    }
+    .btn-outline:hover { background: var(--slate-soft); transform: translateY(-1px); }
+    .btn-outline .stars { color: var(--gold); font-size: 12px; letter-spacing: -1px; }
+
+    /* ============================================================
+       STEPS
+       ============================================================ */
+    .steps-section { background: #fff; border-top: 1px solid var(--border); }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 760px) { .steps-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
+    .step-card {
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .step-num {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: var(--slate);
+      color: var(--gold);
+      font-family: 'Space Mono', monospace;
+      font-weight: 700;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .step-card:last-child .step-num { background: var(--teal); color: #fff; }
+    .step-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--slate);
+      margin: 0;
+    }
+    .step-desc {
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--text-soft);
+      margin: 0;
+    }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    .site-footer {
+      background: var(--slate);
+      color: #fff;
+      padding: 56px 0 96px;
+    }
+    @media (min-width: 1024px) { .site-footer { padding: 64px 0 28px; } }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 30px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    @media (min-width: 820px) { .footer-grid { grid-template-columns: 1.3fr 1fr; gap: 40px; } }
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .footer-brand .wordmark-main { font-size: 16px; }
+    .footer-loc {
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      margin: 8px 0 0;
+      text-transform: uppercase;
+    }
+    .footer-about {
+      font-size: 13.5px;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.72);
+      margin: 14px 0 0;
+      max-width: 440px;
+    }
+    .footer-info {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .footer-info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.88);
+    }
+    .footer-info-row svg {
+      width: 16px;
+      height: 16px;
+      color: var(--gold);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .footer-info-row a { color: #fff; font-weight: 600; }
+    .footer-info-row a:hover { color: var(--gold); }
+    .footer-cta { margin-top: 22px; }
+    .footer-cta .btn-wa { width: auto; display: inline-flex; padding: 12px 20px; font-size: 13px; }
+
+    .footer-map {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      height: 260px;
+      background: var(--slate-soft);
+    }
+    .footer-map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+    .footer-map-cap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.55);
+      margin-top: 10px;
+    }
+    .footer-map-cap a { color: var(--gold); font-weight: 600; }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      text-align: center;
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+    @media (min-width: 640px) {
+      .footer-bottom { flex-direction: row; justify-content: space-between; text-align: left; }
+    }
+    .credit {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: rgba(255, 255, 255, 0.78);
+      transition: all 0.2s;
+    }
+    .credit:hover { border-color: rgba(200, 138, 30, 0.5); color: #fff; }
+    .credit .heart { color: #E11D48; width: 12px; height: 12px; }
+    .credit .brand { color: var(--gold); font-weight: 700; }
+
+    /* ============================================================
+       STICKY MOBILE BAR
+       ============================================================ */
+    .sticky-bar {
+      position: fixed;
+      inset-inline: 0;
+      bottom: 0;
+      z-index: 45;
+      background: rgba(14, 26, 24, 0.97);
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+      box-shadow: 0 -12px 30px rgba(0, 0, 0, 0.28);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+    }
+    @media (min-width: 1024px) { .sticky-bar { display: none; } }
+    .sticky-inner {
+      max-width: 520px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .sticky-rating {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      color: #fff;
+    }
+    .sticky-rating strong {
+      font-family: 'Outfit', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+    .sticky-rating strong .star { color: var(--gold); }
+    .sticky-rating small {
+      font-size: 10px;
+      color: rgba(255, 255, 255, 0.7);
+    }
+    .sticky-wa {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: var(--wa);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 11px 14px;
+      border-radius: 10px;
+      transition: background 0.2s;
+      box-shadow: 0 8px 20px -8px rgba(22, 163, 74, 0.6);
+    }
+    .sticky-wa:hover { background: var(--wa-hover); }
+    .sticky-wa svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+    /* ============================================================
+       PORTAL SHEETS & BACKDROP
+       ============================================================ */
+    #sm-overlay-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(14, 26, 24, 0.68);
+      -webkit-backdrop-filter: blur(4px);
+      backdrop-filter: blur(4px);
+      opacity: 0;
+      pointer-events: none;
+      visibility: hidden;
+      transition: opacity 0.24s ease, visibility 0.24s ease;
+    }
+    #sm-overlay-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+      visibility: visible;
+    }
+
+    .sm-portal-sheet {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1000;
+      max-height: 88vh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      background: #fff;
+      border-top-left-radius: 22px;
+      border-top-right-radius: 22px;
+      padding: 18px 18px calc(18px + env(safe-area-inset-bottom, 0px));
+      box-shadow: var(--shadow-sheet);
+      transform: translateY(105%);
+      opacity: 0;
+      pointer-events: none;
+      visibility: hidden;
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease, visibility 0.22s ease;
+      will-change: transform, opacity;
+    }
+    .sm-portal-sheet.is-open {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+      visibility: visible;
+    }
+    @media (min-width: 768px) {
+      .sm-portal-sheet {
+        top: 50%;
+        left: 50%;
+        right: auto;
+        bottom: auto;
+        width: calc(100% - 32px);
+        max-width: 460px;
+        max-height: 86vh;
+        border-radius: 18px;
+        padding: 22px;
+        transform: translate(-50%, -46%) scale(0.96);
+      }
+      .sm-portal-sheet.is-open { transform: translate(-50%, -50%) scale(1); }
+    }
+    .sheet-handle {
+      width: 40px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--border);
+      margin: 0 auto 14px;
+    }
+    @media (min-width: 768px) { .sheet-handle { display: none; } }
+    .sheet-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .sheet-head .eyebrow { color: var(--teal); }
+    .sheet-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 19px;
+      color: var(--slate);
+      margin: 2px 0 0;
+      letter-spacing: -0.01em;
+    }
+    .sheet-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 0;
+      background: var(--linen);
+      color: var(--slate);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.2s;
+    }
+    .sheet-close:hover { background: var(--border); }
+    .sheet-close svg { width: 15px; height: 15px; }
+
+    .sheet-options { display: flex; flex-direction: column; gap: 8px; }
+    .sheet-option {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      width: 100%;
+      text-align: left;
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 13px;
+      transition: all 0.18s;
+    }
+    .sheet-option:hover { background: #fff; border-color: var(--teal); }
+    .sheet-option.is-selected {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+      box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.18);
+    }
+    .opt-code {
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      color: #fff;
+      background: var(--slate);
+      padding: 3px 6px;
+      border-radius: 5px;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .sheet-option.is-selected .opt-code { background: var(--teal); }
+    .opt-label {
+      flex: 1;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--slate);
+      line-height: 1.35;
+    }
+    .opt-meta {
+      display: block;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-soft);
+      margin-top: 2px;
+    }
+    .opt-check {
+      color: var(--teal);
+      font-weight: 700;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       CALENDAR
+       ============================================================ */
+    .cal-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .cal-nav {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--slate);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.18s;
+    }
+    .cal-nav:hover { border-color: var(--teal); color: var(--teal); }
+    .cal-nav svg { width: 15px; height: 15px; }
+    .cal-label {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--slate);
+      text-align: center;
+      flex: 1;
+    }
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 4px;
+    }
+    .cal-dow {
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--text-mute);
+      text-align: center;
+      padding: 4px 0 6px;
+      text-transform: uppercase;
+    }
+    .cal-day {
+      aspect-ratio: 1 / 1;
+      border: 1px solid transparent;
+      border-radius: 9px;
+      background: transparent;
+      color: var(--slate);
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s;
+    }
+    .cal-day:hover:not(:disabled) {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+    }
+    .cal-day.is-out {
+      color: var(--text-mute);
+      opacity: 0.4;
+      cursor: default;
+    }
+    .cal-day.is-today {
+      border-color: var(--teal);
+      color: var(--teal);
+      font-weight: 700;
+    }
+    .cal-day.is-selected {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #fff;
+      font-weight: 700;
+    }
+    .cal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .cal-action {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--slate);
+      transition: all 0.18s;
+    }
+    .cal-action:hover { border-color: var(--teal); color: var(--teal); }
+    .cal-action.primary {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #fff;
+    }
+    .cal-action.primary:hover { background: var(--teal-deep); border-color: var(--teal-deep); color: #fff; }
+    .cal-note {
+      font-size: 11px;
+      color: var(--text-mute);
+      text-align: center;
+      margin: 10px 0 0;
+    }
+
+    /* ============================================================
+       MEDIA PROTECTION
+       ============================================================ */
+    .media-guard,
+    .media-guard img {
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    /* ============================================================
+       REVEAL ANIMATION
+       ============================================================ */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .live-dot { animation: none; }
+    }
+
+    /* Hide horizontal overflow from any decorative elements */
+    .overflow-safe { overflow: hidden; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="wordmark" aria-label="Taxi Uvita 24H — home">
+        <span class="wordmark-main">TAXI UVITA</span>
+        <span class="wordmark-badge">24H</span>
+        <span class="live-pill"><span class="live-dot"></span>24/7</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#fleet" data-i18n="nav_fleet">Fleet</a>
+        <a href="#routes" data-i18n="nav_routes">Routes</a>
+        <a href="#host" data-i18n="nav_host">Fernando</a>
+        <a href="#reviews" data-i18n="nav_reviews">Reviews</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" id="lang-en" data-lang-btn="en" onclick="UvitaEngine.setLanguage('en', true)" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" id="lang-es" data-lang-btn="es" onclick="UvitaEngine.setLanguage('es', true)" aria-pressed="false">ES</button>
+        </div>
+        <a href="https://wa.me/50687893924" data-wa="general" target="_blank" rel="noopener noreferrer" class="btn-wa-header" aria-label="WhatsApp Fernando">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+          </svg>
+          <span data-i18n="nav_wa">WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section id="top" class="hero">
+    <div class="hero-media" aria-hidden="true">
+      <img src="hero.jpg" alt="" draggable="false" />
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <a href="https://www.google.com/maps/place/TAXI+UVITA+24HORAS+%26+SHUTTLES/@9.1718037,-83.7387883,17z/data=!3m1!4b1!4m6!3m5!1s0x8fa1577ebae648e1:0x9ecd52797a892853!8m2!3d9.1718037!4d-83.7387883!16s%2Fg%2F11vf0zjh4n" target="_blank" rel="noopener noreferrer" class="authority-pill">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span data-i18n="hero_pill">4.9 · 15 Google Reviews · Open 24/7</span>
+          </a>
+
+          <h1 class="hero-h1" data-i18n-html="hero_h1">24/7 Safe Taxi &amp; <span class="accent">Private Shuttles</span> in Uvita</h1>
+
+          <p class="hero-sub" data-i18n-html="hero_sub">Led by local host <strong>Fernando</strong>. Private SUV &amp; 4x4 pickups across Costa Ballena — late-night arrivals, Nauyaca Waterfalls, and SJO airport transfers.</p>
+
+          <div class="hero-perks">
+            <span class="hero-perk" data-i18n="hero_perk_1">True 24/7 &amp; Night Pickups</span>
+            <span class="hero-perk" data-i18n="hero_perk_2">Modern SUV + 4x4 Fleet</span>
+            <span class="hero-perk" data-i18n="hero_perk_3">Fast Short-Notice WhatsApp</span>
+          </div>
+        </div>
+
+        <!-- Booking Card -->
+        <div class="booking-card" aria-label="Booking form">
+          <div class="booking-head">
+            <div>
+              <p class="eyebrow" data-i18n="booking_eyebrow">Instant Fare Quote</p>
+              <h2 class="booking-title" data-i18n="booking_title">Plan Your Ride</h2>
+            </div>
+            <span class="booking-live"><span class="live-dot"></span><span data-i18n="booking_live">24/7 Live</span></span>
+          </div>
+
+          <div class="mode-tabs" role="tablist" aria-label="Booking mode">
+            <button type="button" class="mode-tab is-active" data-mode="local" onclick="UvitaEngine.setMode('local')" role="tab" aria-selected="true" data-i18n="mode_local">Local Uvita &amp; Waterfalls</button>
+            <button type="button" class="mode-tab" data-mode="airport" onclick="UvitaEngine.setMode('airport')" role="tab" aria-selected="false" data-i18n="mode_airport">Airport &amp; Long-Distance</button>
+          </div>
+
+          <form onsubmit="return false;" novalidate>
+            <div class="field">
+              <span class="field-label" id="lbl-dest" data-i18n="label_dest">Destination</span>
+              <button type="button" class="trigger" onclick="UvitaEngine.openSheet('sheet-dest')" aria-haspopup="dialog" aria-labelledby="lbl-dest">
+                <span class="trigger-badge" id="dest-badge">UVT</span>
+                <span class="trigger-text" id="dest-text">Hotels &amp; Airbnbs in Uvita</span>
+                <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+              </button>
+            </div>
+
+            <div class="field">
+              <span class="field-label" id="lbl-date" data-i18n="label_date">Date (Optional)</span>
+              <button type="button" class="trigger" onclick="UvitaEngine.openSheet('sheet-date')" aria-haspopup="dialog" aria-labelledby="lbl-date">
+                <span class="trigger-icon" aria-hidden="true">📅</span>
+                <span class="trigger-text is-placeholder" id="date-text" data-i18n="date_placeholder">Add date (optional)</span>
+                <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+              </button>
+            </div>
+
+            <div class="field">
+              <span class="field-label" id="lbl-veh" data-i18n="label_vehicle">Vehicle Preference</span>
+              <button type="button" class="trigger" onclick="UvitaEngine.openSheet('sheet-vehicle')" aria-haspopup="dialog" aria-labelledby="lbl-veh">
+                <span class="trigger-badge" id="veh-badge">SUV</span>
+                <span class="trigger-text" id="veh-text">Modern SUV (up to 4 pax + luggage)</span>
+                <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+              </button>
+            </div>
+
+            <a href="https://wa.me/50687893924" data-wa="booking" target="_blank" rel="noopener noreferrer" class="btn-wa booking-cta">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+              </svg>
+              <span data-i18n="cta_book">Check Fare on WhatsApp</span>
+            </a>
+            <p class="booking-note" data-i18n="booking_note">Direct WhatsApp · No booking fees · 24/7 dispatch</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NIGHT SAFETY STRIP
+       ============================================================ -->
+  <div class="night-strip">
+    <div class="container">
+      <div class="night-strip-inner">
+        <span class="night-item"><span class="mono">24/7</span><span class="dot"></span><span data-i18n="night_1">Late-Night Pickups</span></span>
+        <span class="night-item"><span class="dot"></span><span data-i18n="night_2">Safe Bus Stop Waiting</span></span>
+        <span class="night-item"><span class="mono">4X4</span><span class="dot"></span><span data-i18n="night_3">Jungle &amp; Mountain Access</span></span>
+        <span class="night-item"><span class="mono">SJO</span><span class="dot"></span><span data-i18n="night_4">Night Airport Transfers</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       TRUST STRIP
+       ============================================================ -->
+  <section class="trust-section">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-card reveal">
+          <div class="trust-icon gold">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+          <div>
+            <h3 class="trust-title" data-i18n="trust_1_title">4.9★ Google Rated</h3>
+            <p class="trust-desc" data-i18n="trust_1_desc">15 verified reviews from real Uvita travelers.</p>
+          </div>
+        </div>
+
+        <div class="trust-card reveal">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <h3 class="trust-title" data-i18n="trust_2_title">True 24/7 &amp; Night Pickups</h3>
+            <p class="trust-desc" data-i18n="trust_2_desc">Late-night arrivals and early-morning departures.</p>
+          </div>
+        </div>
+
+        <div class="trust-card reveal">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/></svg>
+          </div>
+          <div>
+            <h3 class="trust-title" data-i18n="trust_3_title">SUV + 4x4 Fleet</h3>
+            <p class="trust-desc" data-i18n="trust_3_desc">Comfort for airport runs, 4x4 for mountain villas.</p>
+          </div>
+        </div>
+
+        <div class="trust-card reveal">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
+          </div>
+          <div>
+            <h3 class="trust-title" data-i18n="trust_4_title">Fast Short-Notice WhatsApp</h3>
+            <p class="trust-desc" data-i18n="trust_4_desc">Real replies from Fernando, not a call center.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FLEET
+       ============================================================ -->
+  <section id="fleet" class="fleet-section section-pad">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow" data-i18n="fleet_eyebrow">Dual-Vehicle Fleet</p>
+        <h2 class="h-section" data-i18n="fleet_title">The Right Vehicle for Every Road in Uvita</h2>
+        <p class="lead" data-i18n="fleet_lead">One comfortable A/C SUV for airport luggage and four passengers. One Mitsubishi 4x4 pickup for steep gravel villas and jungle roads. Fernando brings the right one.</p>
+      </div>
+
+      <div class="fleet-grid">
+        <article class="fleet-card reveal">
+          <div class="fleet-media media-guard">
+            <img src="airport-sjo.jpg" alt="White Hyundai Tucson SUV at SJO airport terminal curb" draggable="false" loading="lazy" />
+            <span class="fleet-tag" data-i18n="suv_tag">Airport &amp; Highway</span>
+          </div>
+          <div class="fleet-body">
+            <p class="fleet-model">Hyundai Tucson</p>
+            <h3 class="fleet-title" data-i18n="suv_title">Modern SUV — Up to 4 Pax + Luggage</h3>
+            <p class="fleet-desc" data-i18n="suv_desc">Cold A/C, generous trunk space, and a smooth highway ride. The go-to choice for SJO airport transfers, San José hotel pickups, and comfortable family rides around Costa Ballena.</p>
+            <div class="fleet-specs">
+              <span class="spec-chip" data-i18n="suv_spec_1">Cold A/C</span>
+              <span class="spec-chip" data-i18n="suv_spec_2">4 Passengers + Luggage</span>
+              <span class="spec-chip" data-i18n="suv_spec_3">Airport-Ready</span>
+            </div>
+            <div class="fleet-cta">
+              <a href="https://wa.me/50687893924" data-wa="fleet_suv" target="_blank" rel="noopener noreferrer" class="btn-wa-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+                <span data-i18n="fleet_cta">Reserve on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="fleet-card reveal">
+          <div class="fleet-media media-guard">
+            <img src="truck-4x4.jpg" alt="White Mitsubishi L200 4x4 on a jungle mountain road" draggable="false" loading="lazy" />
+            <span class="fleet-tag gold" data-i18n="fourby_tag">Mountain &amp; Jungle</span>
+          </div>
+          <div class="fleet-body">
+            <p class="fleet-model">Mitsubishi L200</p>
+            <h3 class="fleet-title" data-i18n="fourby_title">4x4 Pickup — Steep Villas &amp; Jungle Roads</h3>
+            <p class="fleet-desc" data-i18n="fourby_desc">High clearance and real four-wheel drive for the steep gravel driveways of Uvita and Ojochal hillside Airbnbs, plus rainy-season jungle tracks a standard cab simply can't handle.</p>
+            <div class="fleet-specs">
+              <span class="spec-chip" data-i18n="fourby_spec_1">True 4x4</span>
+              <span class="spec-chip" data-i18n="fourby_spec_2">High Clearance</span>
+              <span class="spec-chip" data-i18n="fourby_spec_3">Rainy-Season Ready</span>
+            </div>
+            <div class="fleet-cta">
+              <a href="https://wa.me/50687893924" data-wa="fleet_4x4" target="_blank" rel="noopener noreferrer" class="btn-wa-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+                <span data-i18n="fleet_cta">Reserve on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ROUTES
+       ============================================================ -->
+  <section id="routes" class="section-pad">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow" data-i18n="routes_eyebrow">Photo-Driven Routes &amp; Excursions</p>
+        <h2 class="h-section" data-i18n="routes_title">Where Fernando Drives Most</h2>
+        <p class="lead" data-i18n="routes_lead">Tap any card to open a pre-filled WhatsApp quote for that exact route. No fixed prices invented — just a fast, fair fare from the driver who knows the road.</p>
+      </div>
+
+      <div class="routes-grid">
+        <!-- Card 1: Local Uvita & Bahía Ballena -->
+        <article class="route-card reveal">
+          <div class="route-media media-guard">
+            <img src="coast-view.jpg" alt="Uvita coastline and Bahía Ballena" draggable="false" loading="lazy" />
+            <span class="route-tag gold" data-i18n="route1_tag">Local 24/7</span>
+          </div>
+          <div class="route-body">
+            <h3 class="route-title" data-i18n="route1_title">Local Uvita &amp; Bahía Ballena</h3>
+            <p class="route-desc" data-i18n="route1_desc">Hotels, Airbnbs, Marino Ballena / Whale's Tail, and late-night bus stop pickups. The short ride that matters most.</p>
+            <div class="route-cta">
+              <a href="https://wa.me/50687893924" data-wa="local" target="_blank" rel="noopener noreferrer" class="btn-wa-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+                <span data-i18n="route_cta">Check Fare on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Nauyaca Waterfalls -->
+        <article class="route-card reveal">
+          <div class="route-media duotone media-guard">
+            <img src="coast-view.jpg" alt="Nauyaca Waterfalls and Costa Ballena jungle coast" draggable="false" loading="lazy" />
+            <span class="route-tag" data-i18n="route2_tag">Round-Trip</span>
+          </div>
+          <div class="route-body">
+            <h3 class="route-title" data-i18n="route2_title">Nauyaca Waterfalls Round-Trip</h3>
+            <p class="route-desc" data-i18n="route2_desc">Direct pickup from your hotel or Airbnb with a scheduled return. The exact run Faith and Caleb made famous in the reviews.</p>
+            <div class="route-cta">
+              <a href="https://wa.me/50687893924" data-wa="nauyaca" target="_blank" rel="noopener noreferrer" class="btn-wa-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+                <span data-i18n="route_cta">Check Fare on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: SJO Airport & San José Hotels (mosaic) -->
+        <article class="route-card reveal">
+          <div class="route-mosaic media-guard">
+            <img src="airport-sjo.jpg" alt="White Hyundai Tucson at SJO airport terminal" draggable="false" loading="lazy" />
+            <img src="hotel-sjo.jpg" alt="San José hotel pickup outside Barceló San José" draggable="false" loading="lazy" />
+            <span class="route-tag" data-i18n="route3_tag">SJO ~3.5–4 hrs</span>
+          </div>
+          <div class="route-body">
+            <h3 class="route-title" data-i18n="route3_title">SJO Airport &amp; San José Hotels</h3>
+            <p class="route-desc" data-i18n="route3_desc">Private door-to-door from Juan Santamaría International or your San José hotel, with late-night safe transfers and luggage help.</p>
+            <div class="route-cta">
+              <a href="https://wa.me/50687893924" data-wa="sjo" target="_blank" rel="noopener noreferrer" class="btn-wa-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+                <span data-i18n="route_cta">Check Fare on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Dominical, Ojochal, Manuel Antonio, Sierpe, Puerto Jiménez -->
+        <article class="route-card reveal">
+          <div class="route-media media-guard">
+            <img src="puerto-jimenez.jpg" alt="Night transfer to Puerto Jiménez and the Osa Peninsula" draggable="false" loading="lazy" />
+            <span class="route-tag" data-i18n="route4_tag">South Pacific</span>
+          </div>
+          <div class="route-body">
+            <h3 class="route-title" data-i18n="route4_title">Dominical, Ojochal, Manuel Antonio, Sierpe &amp; Puerto Jiménez</h3>
+            <p class="route-desc" data-i18n="route4_desc">Long-distance South Pacific runs to Quepos, Sierpe for Drake Bay, and the Osa Peninsula. Comfortable SUV or 4x4, your call.</p>
+            <div class="route-cta">
+              <a href="https://wa.me/50687893924" data-wa="osa" target="_blank" rel="noopener noreferrer" class="btn-wa-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+                <span data-i18n="route_cta">Check Fare on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HOST SPOTLIGHT
+       ============================================================ -->
+  <section id="host" class="host-section section-pad">
+    <div class="container">
+      <div class="host-card reveal">
+        <div class="host-media media-guard">
+          <img src="host.jpg" alt="Fernando, local host of Taxi Uvita 24 Horas" draggable="false" loading="lazy" />
+          <div class="host-nameplate">
+            <p class="mono" data-i18n="host_role">Local Host &amp; Driver</p>
+            <h3>Fernando</h3>
+            <p data-i18n="host_location">Uvita, Costa Ballena</p>
+          </div>
+        </div>
+        <div class="host-body">
+          <p class="eyebrow" data-i18n="host_eyebrow">Meet Fernando &amp; Trusted Crew</p>
+          <h2 data-i18n="host_title">The Driver Who Answers at 2 AM</h2>
+          <p data-i18n="host_desc">Fernando runs TAXI UVITA 24HORAS with a small, trusted crew — including driver Caleb, named in the Google reviews below. They answer short-notice WhatsApp messages, wait with you at bus stops so you feel safe, drive punctually, and quote fair local rates.</p>
+
+          <div class="host-traits">
+            <div class="host-trait">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span data-i18n="host_trait_1">Short-notice WhatsApp replies</span>
+            </div>
+            <div class="host-trait">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span data-i18n="host_trait_2">Safe late-night bus stop waiting</span>
+            </div>
+            <div class="host-trait">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span data-i18n="host_trait_3">Punctual door-to-door driving</span>
+            </div>
+            <div class="host-trait">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span data-i18n="host_trait_4">Fair local rates, no surprises</span>
+            </div>
+          </div>
+
+          <div class="host-cta">
+            <a href="https://wa.me/50687893924" data-wa="host" target="_blank" rel="noopener noreferrer" class="btn-wa">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+              <span data-i18n="host_cta">Message Fernando on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       REVIEWS
+       ============================================================ -->
+  <section id="reviews" class="section-pad">
+    <div class="container">
+      <div class="reviews-head reveal">
+        <div>
+          <div class="reviews-score">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="mono" data-i18n="reviews_eyebrow">4.9★ · 15 Google Reviews</span>
+          </div>
+          <h2 class="h-section" data-i18n="reviews_title">Real Riders, Real Reviews</h2>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="review-top">
+            <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <span class="review-badge" data-i18n="rev1_tag">Nauyaca Round-Trip</span>
+          </div>
+          <blockquote class="review-quote" data-i18n="rev1_text">"Easily arranged transportation to and from Nauyaca Waterfalls with Caleb via WhatsApp at short notice for a fair price. The car was comfortable for four people. Friendly, punctual, and drove safely."</blockquote>
+          <div class="review-footer">
+            <div>
+              <p class="review-name">Faith E</p>
+              <p class="review-source" data-i18n="rev_source">Verified Google Review</p>
+            </div>
+            <a href="https://www.google.com/maps/place/TAXI+UVITA+24HORAS+%26+SHUTTLES/@9.1718037,-83.7387883,17z/data=!3m1!4b1!4m6!3m5!1s0x8fa1577ebae648e1:0x9ecd52797a892853!8m2!3d9.1718037!4d-83.7387883!16s%2Fg%2F11vf0zjh4n" target="_blank" rel="noopener noreferrer" class="review-verify" data-i18n="rev_verify">Verify on Google ↗</a>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-top">
+            <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <span class="review-badge" data-i18n="rev2_tag">Late-Night Safety</span>
+          </div>
+          <blockquote class="review-quote" data-i18n="rev2_text">"We were waiting for a bus in the middle of the night and our driver Caleb not only showed up on such short notice, but also waited with us so we felt safe."</blockquote>
+          <div class="review-footer">
+            <div>
+              <p class="review-name">Greta Birkeland</p>
+              <p class="review-source" data-i18n="rev_source">Verified Google Review</p>
+            </div>
+            <a href="https://www.google.com/maps/place/TAXI+UVITA+24HORAS+%26+SHUTTLES/@9.1718037,-83.7387883,17z/data=!3m1!4b1!4m6!3m5!1s0x8fa1577ebae648e1:0x9ecd52797a892853!8m2!3d9.1718037!4d-83.7387883!16s%2Fg%2F11vf0zjh4n" target="_blank" rel="noopener noreferrer" class="review-verify" data-i18n="rev_verify">Verify on Google ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="reviews-foot reveal">
+        <a href="https://www.google.com/maps/place/TAXI+UVITA+24HORAS+%26+SHUTTLES/@9.1718037,-83.7387883,17z/data=!3m1!4b1!4m6!3m5!1s0x8fa1577ebae648e1:0x9ecd52797a892853!8m2!3d9.1718037!4d-83.7387883!16s%2Fg%2F11vf0zjh4n" target="_blank" rel="noopener noreferrer" class="btn-outline">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span data-i18n="reviews_all_cta">Read all 15 reviews on Google ↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STEPS
+       ============================================================ -->
+  <section class="steps-section section-pad">
+    <div class="container">
+      <div class="sec-head center reveal">
+        <p class="eyebrow" data-i18n="steps_eyebrow">Simple 3-Step Flow</p>
+        <h2 class="h-section" data-i18n="steps_title">From WhatsApp to Your Door</h2>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <div class="step-num">01</div>
+          <h3 class="step-title" data-i18n="step1_title">Tap WhatsApp</h3>
+          <p class="step-desc" data-i18n="step1_desc">Send your pickup spot, destination, and group size. Fernando replies fast — even at 2 AM.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">02</div>
+          <h3 class="step-title" data-i18n="step2_title">Instant Fair Quote</h3>
+          <p class="step-desc" data-i18n="step2_desc">Get a clear, fair fare with the right vehicle confirmed before you commit. No invented prices.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">03</div>
+          <h3 class="step-title" data-i18n="step3_title">Safe Door-to-Door Ride</h3>
+          <p class="step-desc" data-i18n="step3_desc">Your driver arrives on time, helps with luggage, and gets you there comfortably and safely.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="wordmark-main">TAXI UVITA</span>
+            <span class="wordmark-badge">24H</span>
+          </div>
+          <p class="footer-loc" data-i18n="footer_loc">Uvita · Puntarenas · Costa Ballena · 60504</p>
+          <p class="footer-about" data-i18n="footer_about">24/7 safe taxi and private shuttle service across Uvita, Costa Ballena, and the South Pacific. Modern SUV and 4x4 pickups, led by Fernando and his trusted crew.</p>
+
+          <div class="footer-info">
+            <div class="footer-info-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+              <span data-i18n="footer_address">Uvita, Puntarenas Province, 60504, Costa Rica</span>
+            </div>
+            <div class="footer-info-row">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+              <a href="tel:+50687893924">+506 8789 3924</a>
+            </div>
+            <div class="footer-info-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span data-i18n="footer_hours">Open 24/7 · Monday–Sunday · Late-night &amp; early-morning pickups</span>
+            </div>
+          </div>
+
+          <div class="footer-cta">
+            <a href="https://wa.me/50687893924" data-wa="general" target="_blank" rel="noopener noreferrer" class="btn-wa">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+              <span data-i18n="footer_cta">Message Fernando on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-map">
+            <iframe
+              title="TAXI UVITA 24HORAS &amp; SHUTTLES location"
+              src="https://maps.google.com/maps?q=Uvita%2C%20Puntarenas%2C%20Costa%20Rica&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div class="footer-map-cap">
+            <span data-i18n="footer_map_cap">Uvita, Costa Ballena · Puntarenas 60504</span>
+            <a href="https://www.google.com/maps/place/TAXI+UVITA+24HORAS+%26+SHUTTLES/@9.1718037,-83.7387883,17z/data=!3m1!4b1!4m6!3m5!1s0x8fa1577ebae648e1:0x9ecd52797a892853!8m2!3d9.1718037!4d-83.7387883!16s%2Fg%2F11vf0zjh4n" target="_blank" rel="noopener noreferrer" data-i18n="footer_open_maps">Open Google listing ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> TAXI UVITA 24HORAS &amp; SHUTTLES. <span data-i18n="footer_rights">All rights reserved.</span></p>
+        <a href="https://studiomogli.com" target="_blank" rel="noopener noreferrer" class="credit">
+          <span data-i18n="credit_prefix">Made with</span>
+          <svg class="heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          <span data-i18n="credit_by">by</span>
+          <span class="brand">Studio Mogli</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       STICKY MOBILE BAR
+       ============================================================ -->
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <div class="sticky-rating">
+        <strong>4.9 <span class="star">★</span></strong>
+        <small data-i18n="sticky_reviews">15 Google Reviews</small>
+      </div>
+      <a href="https://wa.me/50687893924" data-wa="general" target="_blank" rel="noopener noreferrer" class="sticky-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+        <span data-i18n="sticky_cta">Book on WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ROOT-LEVEL PORTAL OVERLAYS
+       ============================================================ -->
+  <div id="sm-overlay-backdrop" aria-hidden="true" onclick="UvitaEngine.closeAllSheets()"></div>
+
+  <!-- Destination Sheet -->
+  <div id="sheet-dest" role="dialog" aria-modal="true" aria-labelledby="sheet-dest-title" class="sm-portal-sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-head">
+      <div>
+        <p class="eyebrow" data-i18n="sheet_dest_eyebrow">Booking · Step 1</p>
+        <h3 id="sheet-dest-title" class="sheet-title" data-i18n="label_dest">Destination</h3>
+      </div>
+      <button type="button" class="sheet-close" onclick="UvitaEngine.closeAllSheets()" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="dest-options" class="sheet-options" role="listbox" aria-label="Destination options"></div>
+  </div>
+
+  <!-- Date Sheet -->
+  <div id="sheet-date" role="dialog" aria-modal="true" aria-labelledby="sheet-date-title" class="sm-portal-sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-head">
+      <div>
+        <p class="eyebrow" data-i18n="sheet_date_eyebrow">Booking · Optional</p>
+        <h3 id="sheet-date-title" class="sheet-title" data-i18n="label_date">Date (Optional)</h3>
+      </div>
+      <button type="button" class="sheet-close" onclick="UvitaEngine.closeAllSheets()" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="cal-top">
+      <button type="button" class="cal-nav" onclick="UvitaEngine.prevMonth()" aria-label="Previous month">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+      </button>
+      <div class="cal-label" id="cal-label">—</div>
+      <button type="button" class="cal-nav" onclick="UvitaEngine.nextMonth()" aria-label="Next month">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+      </button>
+    </div>
+
+    <div class="cal-grid" id="cal-grid" role="grid" aria-label="Calendar"></div>
+
+    <div class="cal-actions">
+      <button type="button" class="cal-action" onclick="UvitaEngine.clearDate()" data-i18n="cal_clear">Clear</button>
+      <button type="button" class="cal-action primary" onclick="UvitaEngine.pickToday()" data-i18n="cal_today">Today</button>
+    </div>
+    <p class="cal-note" data-i18n="cal_note">Dates use your local timezone. Optional — you can also just message Fernando.</p>
+  </div>
+
+  <!-- Vehicle Sheet -->
+  <div id="sheet-vehicle" role="dialog" aria-modal="true" aria-labelledby="sheet-vehicle-title" class="sm-portal-sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-head">
+      <div>
+        <p class="eyebrow" data-i18n="sheet_vehicle_eyebrow">Booking · Step 2</p>
+        <h3 id="sheet-vehicle-title" class="sheet-title" data-i18n="label_vehicle">Vehicle Preference</h3>
+      </div>
+      <button type="button" class="sheet-close" onclick="UvitaEngine.closeAllSheets()" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="veh-options" class="sheet-options" role="listbox" aria-label="Vehicle options"></div>
+  </div>
+
+  <!-- ============================================================
+       ENGINE
+       ============================================================ -->
+  <script>
+    window.UvitaEngine = (function () {
+      'use strict';
+
+      /* ---------- Constants ---------- */
+      var WA_BASE = 'https://wa.me/50687893924';
+      var LANG_KEY = 'uvita_fernando_lang';
+      var OWNER = 'Fernando';
+
+      /* ---------- State ---------- */
+      var currentLang = 'en';
+      var state = {
+        mode: 'local',
+        destination: 'local-hotel',
+        date: null,
+        vehicle: 'suv'
+      };
+      var cal = { viewYear: 0, viewMonth: 0 };
+
+      /* ---------- Data ---------- */
+      var DESTINATIONS = {
+        local: [
+          { id: 'local-hotel', code: 'UVT', en: 'Hotels & Airbnbs in Uvita', es: 'Hoteles y Airbnbs en Uvita' },
+          { id: 'local-ballena', code: 'MAR', en: "Marino Ballena / Whale's Tail", es: 'Marino Ballena / Cola de la Ballena' },
+          { id: 'local-nauyaca', code: 'NAU', en: 'Nauyaca Waterfalls (Round-Trip)', es: 'Cataratas Nauyaca (Ida y Vuelta)' },
+          { id: 'local-dominical', code: 'DOM', en: 'Dominical', es: 'Dominical' },
+          { id: 'local-ojochal', code: 'OJO', en: 'Ojochal', es: 'Ojochal' },
+          { id: 'local-bus', code: 'BUS', en: 'Late-Night Bus Stop Pickup', es: 'Recogida Nocturna en Parada de Bus' }
+        ],
+        airport: [
+          { id: 'air-sjo', code: 'SJO', en: 'SJO Airport (~3.5–4 hrs)', es: 'Aeropuerto SJO (~3.5–4 hrs)' },
+          { id: 'air-sanjose', code: 'SJ', en: 'San José Hotels', es: 'Hoteles en San José' },
+          { id: 'air-manuel', code: 'MA', en: 'Manuel Antonio / Quepos', es: 'Manuel Antonio / Quepos' },
+          { id: 'air-sierpe', code: 'SIE', en: 'Sierpe (for Drake Bay)', es: 'Sierpe (para Bahía Drake)' },
+          { id: 'air-puerto', code: 'PJM', en: 'Puerto Jiménez / Osa Peninsula', es: 'Puerto Jiménez / Península de Osa' }
+        ]
+      };
+
+      var VEHICLES = [
+        { id: 'suv', code: 'SUV', en: 'Modern SUV (up to 4 pax + luggage)', es: 'SUV Moderna (hasta 4 pasajeros + equipaje)', meta_en: 'Hyundai Tucson · A/C · Airport-ready', meta_es: 'Hyundai Tucson · A/C · Lista para aeropuerto' },
+        { id: '4x4', code: '4X4', en: '4x4 Pickup (steep mountain Airbnbs)', es: 'Pickup 4x4 (Airbnbs en montaña)', meta_en: 'Mitsubishi L200 · Jungle & gravel roads', meta_es: 'Mitsubishi L200 · Caminos de montaña' }
+      ];
+
+      var ROUTE_MESSAGES = {
+        local: {
+          en: "Hi Fernando, I'd like a fare quote for a local ride in Uvita (hotels, Marino Ballena / Whale's Tail, or nearby).",
+          es: "Hola Fernando, quisiera cotizar un traslado local en Uvita (hoteles, Marino Ballena / Cola de la Ballena o cercanos)."
+        },
+        nauyaca: {
+          en: "Hi Fernando, I'd like a fare quote for a round-trip to Nauyaca Waterfalls.",
+          es: "Hola Fernando, quisiera cotizar un viaje ida y vuelta a las Cataratas Nauyaca."
+        },
+        sjo: {
+          en: "Hi Fernando, I'd like a fare quote for an SJO airport transfer or San José hotel pickup.",
+          es: "Hola Fernando, quisiera cotizar un traslado al aeropuerto SJO o recogida en hotel en San José."
+        },
+        osa: {
+          en: "Hi Fernando, I'd like a fare quote for a transfer to Dominical, Ojochal, Manuel Antonio, Sierpe, or Puerto Jiménez (Osa Peninsula).",
+          es: "Hola Fernando, quisiera cotizar un traslado a Dominical, Ojochal, Manuel Antonio, Sierpe o Puerto Jiménez (Península de Osa)."
+        },
+        fleet_suv: {
+          en: "Hi Fernando, I'd like to reserve the Modern SUV (Hyundai Tucson).",
+          es: "Hola Fernando, quisiera reservar la SUV Moderna (Hyundai Tucson)."
+        },
+        fleet_4x4: {
+          en: "Hi Fernando, I'd like to reserve the 4x4 Pickup (Mitsubishi L200) for a mountain or jungle route.",
+          es: "Hola Fernando, quisiera reservar la Pickup 4x4 (Mitsubishi L200) para una ruta de montaña o selva."
+        },
+        host: {
+          en: "Hi Fernando, I found you through your website. I'd like to ask about availability and fares.",
+          es: "Hola Fernando, te encontré por tu sitio web. Quisiera consultar disponibilidad y tarifas."
+        },
+        general: {
+          en: "Hi Fernando, I'd like a fare quote for a taxi or private shuttle in Uvita.",
+          es: "Hola Fernando, quisiera cotizar un taxi o shuttle privado en Uvita."
+        }
+      };
+
+      /* ---------- I18N ---------- */
+      var I18N = {
+        en: {
+          nav_fleet: 'Fleet',
+          nav_routes: 'Routes',
+          nav_host: 'Fernando',
+          nav_reviews: 'Reviews',
+          nav_wa: 'WhatsApp',
+
+          hero_pill: '4.9 · 15 Google Reviews · Open 24/7',
+          hero_h1: '24/7 Safe Taxi & <span class="accent">Private Shuttles</span> in Uvita',
+          hero_sub: 'Led by local host <strong>Fernando</strong>. Private SUV & 4x4 pickups across Costa Ballena — late-night arrivals, Nauyaca Waterfalls, and SJO airport transfers.',
+          hero_perk_1: 'True 24/7 & Night Pickups',
+          hero_perk_2: 'Modern SUV + 4x4 Fleet',
+          hero_perk_3: 'Fast Short-Notice WhatsApp',
+
+          booking_eyebrow: 'Instant Fare Quote',
+          booking_title: 'Plan Your Ride',
+          booking_live: '24/7 Live',
+          mode_local: 'Local Uvita & Waterfalls',
+          mode_airport: 'Airport & Long-Distance',
+          label_dest: 'Destination',
+          label_date: 'Date (Optional)',
+          label_vehicle: 'Vehicle Preference',
+          date_placeholder: 'Add date (optional)',
+          cta_book: 'Check Fare on WhatsApp',
+          booking_note: 'Direct WhatsApp · No booking fees · 24/7 dispatch',
+
+          night_1: 'Late-Night Pickups',
+          night_2: 'Safe Bus Stop Waiting',
+          night_3: 'Jungle & Mountain Access',
+          night_4: 'Night Airport Transfers',
+
+          trust_1_title: '4.9★ Google Rated',
+          trust_1_desc: '15 verified reviews from real Uvita travelers.',
+          trust_2_title: 'True 24/7 & Night Pickups',
+          trust_2_desc: 'Late-night arrivals and early-morning departures.',
+          trust_3_title: 'SUV + 4x4 Fleet',
+          trust_3_desc: 'Comfort for airport runs, 4x4 for mountain villas.',
+          trust_4_title: 'Fast Short-Notice WhatsApp',
+          trust_4_desc: 'Real replies from Fernando, not a call center.',
+
+          fleet_eyebrow: 'Dual-Vehicle Fleet',
+          fleet_title: 'The Right Vehicle for Every Road in Uvita',
+          fleet_lead: 'One comfortable A/C SUV for airport luggage and four passengers. One Mitsubishi 4x4 pickup for steep gravel villas and jungle roads. Fernando brings the right one.',
+          suv_tag: 'Airport & Highway',
+          suv_title: 'Modern SUV — Up to 4 Pax + Luggage',
+          suv_desc: 'Cold A/C, generous trunk space, and a smooth highway ride. The go-to choice for SJO airport transfers, San José hotel pickups, and comfortable family rides around Costa Ballena.',
+          suv_spec_1: 'Cold A/C',
+          suv_spec_2: '4 Passengers + Luggage',
+          suv_spec_3: 'Airport-Ready',
+          fourby_tag: 'Mountain & Jungle',
+          fourby_title: '4x4 Pickup — Steep Villas & Jungle Roads',
+          fourby_desc: "High clearance and real four-wheel drive for the steep gravel driveways of Uvita and Ojochal hillside Airbnbs, plus rainy-season jungle tracks a standard cab simply can't handle.",
+          fourby_spec_1: 'True 4x4',
+          fourby_spec_2: 'High Clearance',
+          fourby_spec_3: 'Rainy-Season Ready',
+          fleet_cta: 'Reserve on WhatsApp',
+
+          routes_eyebrow: 'Photo-Driven Routes & Excursions',
+          routes_title: 'Where Fernando Drives Most',
+          routes_lead: 'Tap any card to open a pre-filled WhatsApp quote for that exact route. No fixed prices invented — just a fast, fair fare from the driver who knows the road.',
+          route1_tag: 'Local 24/7',
+          route1_title: 'Local Uvita & Bahía Ballena',
+          route1_desc: "Hotels, Airbnbs, Marino Ballena / Whale's Tail, and late-night bus stop pickups. The short ride that matters most.",
+          route2_tag: 'Round-Trip',
+          route2_title: 'Nauyaca Waterfalls Round-Trip',
+          route2_desc: 'Direct pickup from your hotel or Airbnb with a scheduled return. The exact run Faith and Caleb made famous in the reviews.',
+          route3_tag: 'SJO ~3.5–4 hrs',
+          route3_title: 'SJO Airport & San José Hotels',
+          route3_desc: 'Private door-to-door from Juan Santamaría International or your San José hotel, with late-night safe transfers and luggage help.',
+          route4_tag: 'South Pacific',
+          route4_title: 'Dominical, Ojochal, Manuel Antonio, Sierpe & Puerto Jiménez',
+          route4_desc: 'Long-distance South Pacific runs to Quepos, Sierpe for Drake Bay, and the Osa Peninsula. Comfortable SUV or 4x4, your call.',
+          route_cta: 'Check Fare on WhatsApp',
+
+          host_role: 'Local Host & Driver',
+          host_location: 'Uvita, Costa Ballena',
+          host_eyebrow: 'Meet Fernando & Trusted Crew',
+          host_title: 'The Driver Who Answers at 2 AM',
+          host_desc: 'Fernando runs TAXI UVITA 24HORAS with a small, trusted crew — including driver Caleb, named in the Google reviews below. They answer short-notice WhatsApp messages, wait with you at bus stops so you feel safe, drive punctually, and quote fair local rates.',
+          host_trait_1: 'Short-notice WhatsApp replies',
+          host_trait_2: 'Safe late-night bus stop waiting',
+          host_trait_3: 'Punctual door-to-door driving',
+          host_trait_4: 'Fair local rates, no surprises',
+          host_cta: 'Message Fernando on WhatsApp',
+
+          reviews_eyebrow: '4.9★ · 15 Google Reviews',
+          reviews_title: 'Real Riders, Real Reviews',
+          rev1_tag: 'Nauyaca Round-Trip',
+          rev1_text: '"Easily arranged transportation to and from Nauyaca Waterfalls with Caleb via WhatsApp at short notice for a fair price. The car was comfortable for four people. Friendly, punctual, and drove safely."',
+          rev2_tag: 'Late-Night Safety',
+          rev2_text: '"We were waiting for a bus in the middle of the night and our driver Caleb not only showed up on such short notice, but also waited with us so we felt safe."',
+          rev_source: 'Verified Google Review',
+          rev_verify: 'Verify on Google ↗',
+          reviews_all_cta: 'Read all 15 reviews on Google ↗',
+
+          steps_eyebrow: 'Simple 3-Step Flow',
+          steps_title: 'From WhatsApp to Your Door',
+          step1_title: 'Tap WhatsApp',
+          step1_desc: 'Send your pickup spot, destination, and group size. Fernando replies fast — even at 2 AM.',
+          step2_title: 'Instant Fair Quote',
+          step2_desc: 'Get a clear, fair fare with the right vehicle confirmed before you commit. No invented prices.',
+          step3_title: 'Safe Door-to-Door Ride',
+          step3_desc: 'Your driver arrives on time, helps with luggage, and gets you there comfortably and safely.',
+
+          footer_loc: 'Uvita · Puntarenas · Costa Ballena · 60504',
+          footer_about: '24/7 safe taxi and private shuttle service across Uvita, Costa Ballena, and the South Pacific. Modern SUV and 4x4 pickups, led by Fernando and his trusted crew.',
+          footer_address: 'Uvita, Puntarenas Province, 60504, Costa Rica',
+          footer_hours: 'Open 24/7 · Monday–Sunday · Late-night & early-morning pickups',
+          footer_cta: 'Message Fernando on WhatsApp',
+          footer_map_cap: 'Uvita, Costa Ballena · Puntarenas 60504',
+          footer_open_maps: 'Open Google listing ↗',
+          footer_rights: 'All rights reserved.',
+          credit_prefix: 'Made with',
+          credit_by: 'by',
+
+          sticky_reviews: '15 Google Reviews',
+          sticky_cta: 'Book on WhatsApp',
+
+          sheet_dest_eyebrow: 'Booking · Step 1',
+          sheet_date_eyebrow: 'Booking · Optional',
+          sheet_vehicle_eyebrow: 'Booking · Step 2',
+          cal_clear: 'Clear',
+          cal_today: 'Today',
+          cal_note: 'Dates use your local timezone. Optional — you can also just message Fernando.',
+
+          wa_summary_header: '--- Traducción para Fernando ---'
+        },
+        es: {
+          nav_fleet: 'Flota',
+          nav_routes: 'Rutas',
+          nav_host: 'Fernando',
+          nav_reviews: 'Reseñas',
+          nav_wa: 'WhatsApp',
+
+          hero_pill: '4.9 · 15 reseñas de Google · Abierto 24/7',
+          hero_h1: 'Taxi 24 Horas y <span class="accent">Shuttles Privados</span> en Uvita',
+          hero_sub: 'Dirigido por el anfitrión local <strong>Fernando</strong>. Recogidas privadas en SUV y 4x4 por toda Costa Ballena — llegadas nocturnas, Cataratas Nauyaca y traslados al aeropuerto SJO.',
+          hero_perk_1: 'Verdadero 24/7 y recogidas nocturnas',
+          hero_perk_2: 'Flota de SUV moderna + 4x4',
+          hero_perk_3: 'Respuesta rápida por WhatsApp',
+
+          booking_eyebrow: 'Cotización Instantánea',
+          booking_title: 'Planifica Tu Viaje',
+          booking_live: '24/7 En Vivo',
+          mode_local: 'Local Uvita y Cataratas',
+          mode_airport: 'Aeropuerto y Larga Distancia',
+          label_dest: 'Destino',
+          label_date: 'Fecha (Opcional)',
+          label_vehicle: 'Preferencia de Vehículo',
+          date_placeholder: 'Agregar fecha (opcional)',
+          cta_book: 'Cotizar por WhatsApp',
+          booking_note: 'WhatsApp directo · Sin cargos de reserva · Despacho 24/7',
+
+          night_1: 'Recogidas nocturnas',
+          night_2: 'Espera segura en paradas de bus',
+          night_3: 'Acceso a montaña y selva',
+          night_4: 'Traslados nocturnos al aeropuerto',
+
+          trust_1_title: '4.9★ en Google',
+          trust_1_desc: '15 reseñas verificadas de viajeros reales en Uvita.',
+          trust_2_title: 'Verdadero 24/7 y nocturno',
+          trust_2_desc: 'Llegadas tarde en la noche y salidas temprano.',
+          trust_3_title: 'Flota SUV + 4x4',
+          trust_3_desc: 'Comodidad para aeropuerto, 4x4 para villas en montaña.',
+          trust_4_title: 'WhatsApp rápido y sin vueltas',
+          trust_4_desc: 'Fernando responde directo, no un call center.',
+
+          fleet_eyebrow: 'Flota de Dos Vehículos',
+          fleet_title: 'El Vehículo Correcto para Cada Camino en Uvita',
+          fleet_lead: 'Una SUV cómoda con A/C para equipaje de aeropuerto y cuatro pasajeros. Una pickup Mitsubishi 4x4 para villas en montaña con lastre y caminos de selva. Fernando lleva el correcto.',
+          suv_tag: 'Aeropuerto y Carretera',
+          suv_title: 'SUV Moderna — Hasta 4 Pasajeros + Equipaje',
+          suv_desc: 'A/C frío, maletero amplio y manejo suave en carretera. La opción ideal para traslados al SJO, recogidas en hoteles de San José y viajes familiares por Costa Ballena.',
+          suv_spec_1: 'A/C Frío',
+          suv_spec_2: '4 Pasajeros + Equipaje',
+          suv_spec_3: 'Lista para Aeropuerto',
+          fourby_tag: 'Montaña y Selva',
+          fourby_title: 'Pickup 4x4 — Villas en Pendiente y Caminos de Selva',
+          fourby_desc: 'Altura libre y tracción 4x4 real para las entradas de lastre empinadas de Airbnbs en las colinas de Uvita y Ojochal, más caminos de selva en temporada de lluvias que un taxi normal no puede tomar.',
+          fourby_spec_1: '4x4 Real',
+          fourby_spec_2: 'Altura Libre',
+          fourby_spec_3: 'Lista para Lluvia',
+          fleet_cta: 'Reservar por WhatsApp',
+
+          routes_eyebrow: 'Rutas y Excursiones',
+          routes_title: 'A Donde Fernando Más Conduce',
+          routes_lead: 'Toca cualquier tarjeta para abrir una cotización pre-llenada por WhatsApp para esa ruta exacta. Sin precios fijos inventados — solo una tarifa rápida y justa del conductor que conoce el camino.',
+          route1_tag: 'Local 24/7',
+          route1_title: 'Local Uvita y Bahía Ballena',
+          route1_desc: 'Hoteles, Airbnbs, Marino Ballena / Cola de la Ballena y recogidas nocturnas en paradas de bus. El viaje corto que más importa.',
+          route2_tag: 'Ida y Vuelta',
+          route2_title: 'Cataratas Nauyaca Ida y Vuelta',
+          route2_desc: 'Recogida directa en tu hotel o Airbnb con regreso programado. El viaje exacto que Faith y Caleb hicieron famoso en las reseñas.',
+          route3_tag: 'SJO ~3.5–4 hrs',
+          route3_title: 'Aeropuerto SJO y Hoteles en San José',
+          route3_desc: 'Puerta a puerta privado desde el Juan Santamaría o tu hotel en San José, con traslados nocturnos seguros y ayuda con el equipaje.',
+          route4_tag: 'Pacífico Sur',
+          route4_title: 'Dominical, Ojochal, Manuel Antonio, Sierpe y Puerto Jiménez',
+          route4_desc: 'Viajes largos por el Pacífico Sur a Quepos, Sierpe para Bahía Drake y la Península de Osa. SUV cómoda o 4x4, tú decides.',
+          route_cta: 'Cotizar por WhatsApp',
+
+          host_role: 'Anfitrión y Conductor Local',
+          host_location: 'Uvita, Costa Ballena',
+          host_eyebrow: 'Conoce a Fernando y su Equipo',
+          host_title: 'El Conductor que Responde a las 2 AM',
+          host_desc: 'Fernando dirige TAXI UVITA 24HORAS con un pequeño equipo de confianza — incluido el conductor Caleb, mencionado en las reseñas de Google. Responden mensajes de WhatsApp con poca anticipación, esperan contigo en las paradas de bus para que te sientas seguro, conducen puntualmente y cotizan tarifas locales justas.',
+          host_trait_1: 'Respuestas rápidas por WhatsApp',
+          host_trait_2: 'Espera segura en paradas de bus',
+          host_trait_3: 'Conducción puntual puerta a puerta',
+          host_trait_4: 'Tarifas locales justas, sin sorpresas',
+          host_cta: 'Escribir a Fernando por WhatsApp',
+
+          reviews_eyebrow: '4.9★ · 15 Reseñas de Google',
+          reviews_title: 'Pasajeros Reales, Reseñas Reales',
+          rev1_tag: 'Nauyaca Ida y Vuelta',
+          rev1_text: '"Organizamos fácilmente el transporte de ida y vuelta a las Cataratas Nauyaca con Caleb por WhatsApp con poca anticipación y a un precio justo. El carro era cómodo para cuatro personas. Amable, puntual y condujo con seguridad."',
+          rev2_tag: 'Seguridad Nocturna',
+          rev2_text: '"Estábamos esperando un bus en medio de la noche y nuestro conductor Caleb no solo llegó con muy poca anticipación, sino que también esperó con nosotros para que nos sintiéramos seguros."',
+          rev_source: 'Reseña Verificada de Google',
+          rev_verify: 'Verificar en Google ↗',
+          reviews_all_cta: 'Leer las 15 reseñas en Google ↗',
+
+          steps_eyebrow: 'Flujo Simple en 3 Pasos',
+          steps_title: 'De WhatsApp a Tu Puerta',
+          step1_title: 'Toca WhatsApp',
+          step1_desc: 'Envía tu punto de recogida, destino y cantidad de personas. Fernando responde rápido — incluso a las 2 AM.',
+          step2_title: 'Cotización Justa al Instante',
+          step2_desc: 'Recibe una tarifa clara y justa con el vehículo correcto confirmado antes de comprometerte. Sin precios inventados.',
+          step3_title: 'Viaje Seguro Puerta a Puerta',
+          step3_desc: 'Tu conductor llega a tiempo, ayuda con el equipaje y te lleva cómodo y seguro.',
+
+          footer_loc: 'Uvita · Puntarenas · Costa Ballena · 60504',
+          footer_about: 'Servicio de taxi y shuttle privado seguro 24/7 en Uvita, Costa Ballena y el Pacífico Sur. SUV moderna y pickup 4x4, dirigido por Fernando y su equipo de confianza.',
+          footer_address: 'Uvita, Provincia de Puntarenas, 60504, Costa Rica',
+          footer_hours: 'Abierto 24/7 · Lunes a Domingo · Recogidas nocturnas y madrugadas',
+          footer_cta: 'Escribir a Fernando por WhatsApp',
+          footer_map_cap: 'Uvita, Costa Ballena · Puntarenas 60504',
+          footer_open_maps: 'Abrir ficha de Google ↗',
+          footer_rights: 'Todos los derechos reservados.',
+          credit_prefix: 'Hecho con',
+          credit_by: 'por',
+
+          sticky_reviews: '15 Reseñas de Google',
+          sticky_cta: 'Reservar por WhatsApp',
+
+          sheet_dest_eyebrow: 'Reserva · Paso 1',
+          sheet_date_eyebrow: 'Reserva · Opcional',
+          sheet_vehicle_eyebrow: 'Reserva · Paso 2',
+          cal_clear: 'Limpiar',
+          cal_today: 'Hoy',
+          cal_note: 'Las fechas usan tu zona horaria local. Opcional — también puedes escribirle a Fernando.',
+
+          wa_summary_header: '--- Traducción para Fernando ---'
+        }
+      };
+
+      /* ---------- Helpers ---------- */
+      function t(key) {
+        var pack = I18N[currentLang] || I18N.en;
+        return pack[key] !== undefined ? pack[key] : (I18N.en[key] || key);
+      }
+
+      function getDest(id) {
+        var all = DESTINATIONS.local.concat(DESTINATIONS.airport);
+        for (var i = 0; i < all.length; i++) { if (all[i].id === id) return all[i]; }
+        return null;
+      }
+
+      function getVehicle(id) {
+        for (var i = 0; i < VEHICLES.length; i++) { if (VEHICLES[i].id === id) return VEHICLES[i]; }
+        return VEHICLES[0];
+      }
+
+      function formatDate(date, lang) {
+        var locale = lang === 'es' ? 'es-CR' : 'en-US';
+        try {
+          return date.toLocaleDateString(locale, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
+        } catch (e) {
+          return date.toISOString().slice(0, 10);
+        }
+      }
+
+      /* ---------- WhatsApp Builders ---------- */
+      function buildBookingMessage() {
+        var dest = getDest(state.destination) || DESTINATIONS[state.mode][0];
+        var veh = getVehicle(state.vehicle);
+        var dateStrEn = state.date ? formatDate(state.date, 'en') : 'To be confirmed';
+        var dateStrEs = state.date ? formatDate(state.date, 'es') : 'Por definir';
+        var modeEn = state.mode === 'local' ? 'Local ride' : 'Airport & long-distance';
+        var modeEs = state.mode === 'local' ? 'Traslado local' : 'Aeropuerto y larga distancia';
+
+        var esBlock = [
+          'Hola ' + OWNER + ', quisiera cotizar un viaje:',
+          '• Tipo: ' + modeEs,
+          '• Destino: ' + dest.es,
+          '• Vehículo: ' + veh.es,
+          '• Fecha: ' + dateStrEs
+        ].join('\n');
+
+        if (currentLang === 'es') {
+          return esBlock;
+        }
+
+        var enBlock = [
+          'Hi ' + OWNER + ', I\'d like a fare quote:',
+          '• Type: ' + modeEn,
+          '• Destination: ' + dest.en,
+          '• Vehicle: ' + veh.en,
+          '• Date: ' + dateStrEn
+        ].join('\n');
+
+        return enBlock + '\n\n' + t('wa_summary_header') + '\n' + esBlock;
+      }
+
+      function buildRouteMessage(key) {
+        var m = ROUTE_MESSAGES[key] || ROUTE_MESSAGES.general;
+        if (currentLang === 'es') return m.es;
+        return m.en + '\n\n' + t('wa_summary_header') + '\n' + m.es;
+      }
+
+      function refreshWhatsAppLinks() {
+        var links = document.querySelectorAll('[data-wa]');
+        for (var i = 0; i < links.length; i++) {
+          var el = links[i];
+          var key = el.getAttribute('data-wa');
+          var msg = key === 'booking' ? buildBookingMessage() : buildRouteMessage(key);
+          el.setAttribute('href', WA_BASE + '?text=' + encodeURIComponent(msg));
+        }
+      }
+
+      /* ---------- UI Updates ---------- */
+      function applyI18N() {
+        var nodes = document.querySelectorAll('[data-i18n]');
+        for (var i = 0; i < nodes.length; i++) {
+          var el = nodes[i];
+          var key = el.getAttribute('data-i18n');
+          var val = t(key);
+          if (val !== undefined && val !== null) {
+            el.textContent = val;
+          }
+        }
+        var htmlNodes = document.querySelectorAll('[data-i18n-html]');
+        for (var j = 0; j < htmlNodes.length; j++) {
+          var h = htmlNodes[j];
+          var hKey = h.getAttribute('data-i18n-html');
+          var hVal = t(hKey);
+          if (hVal !== undefined && hVal !== null) {
+            h.innerHTML = hVal;
+          }
+        }
+      }
+
+      function updateToggle() {
+        var en = document.getElementById('lang-en');
+        var es = document.getElementById('lang-es');
+        if (en) {
+          en.classList.toggle('is-active', currentLang === 'en');
+          en.setAttribute('aria-pressed', currentLang === 'en' ? 'true' : 'false');
+        }
+        if (es) {
+          es.classList.toggle('is-active', currentLang === 'es');
+          es.setAttribute('aria-pressed', currentLang === 'es' ? 'true' : 'false');
+        }
+      }
+
+      function updateModeTabs() {
+        var tabs = document.querySelectorAll('.mode-tab');
+        for (var i = 0; i < tabs.length; i++) {
+          var tab = tabs[i];
+          var isActive = tab.getAttribute('data-mode') === state.mode;
+          tab.classList.toggle('is-active', isActive);
+          tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        }
+      }
+
+      function updateBookingUI() {
+        var dest = getDest(state.destination) || DESTINATIONS[state.mode][0];
+        if (dest) {
+          var destBadge = document.getElementById('dest-badge');
+          var destText = document.getElementById('dest-text');
+          if (destBadge) destBadge.textContent = dest.code;
+          if (destText) destText.textContent = currentLang === 'es' ? dest.es : dest.en;
+        }
+
+        var dateText = document.getElementById('date-text');
+        if (dateText) {
+          if (state.date) {
+            dateText.textContent = formatDate(state.date, currentLang);
+            dateText.classList.remove('is-placeholder');
+          } else {
+            dateText.textContent = t('date_placeholder');
+            dateText.classList.add('is-placeholder');
+          }
+        }
+
+        var veh = getVehicle(state.vehicle);
+        var vehBadge = document.getElementById('veh-badge');
+        var vehText = document.getElementById('veh-text');
+        if (vehBadge) vehBadge.textContent = veh.code;
+        if (vehText) vehText.textContent = currentLang === 'es' ? veh.es : veh.en;
+      }
+
+      function renderDestinationOptions() {
+        var wrap = document.getElementById('dest-options');
+        if (!wrap) return;
+        var list = DESTINATIONS[state.mode];
+        var html = '';
+        for (var i = 0; i < list.length; i++) {
+          var d = list[i];
+          var label = currentLang === 'es' ? d.es : d.en;
+          var isSel = d.id === state.destination;
+          html += '<button type="button" class="sheet-option' + (isSel ? ' is-selected' : '') + '" onclick="UvitaEngine.pickDestination(\'' + d.id + '\')" role="option" aria-selected="' + (isSel ? 'true' : 'false') + '">' +
+            '<span class="opt-code">' + d.code + '</span>' +
+            '<span class="opt-label">' + label + '</span>' +
+            (isSel ? '<span class="opt-check">✓</span>' : '') +
+            '</button>';
+        }
+        wrap.innerHTML = html;
+      }
+
+      function renderVehicleOptions() {
+        var wrap = document.getElementById('veh-options');
+        if (!wrap) return;
+        var html = '';
+        for (var i = 0; i < VEHICLES.length; i++) {
+          var v = VEHICLES[i];
+          var label = currentLang === 'es' ? v.es : v.en;
+          var meta = currentLang === 'es' ? v.meta_es : v.meta_en;
+          var isSel = v.id === state.vehicle;
+          html += '<button type="button" class="sheet-option' + (isSel ? ' is-selected' : '') + '" onclick="UvitaEngine.pickVehicle(\'' + v.id + '\')" role="option" aria-selected="' + (isSel ? 'true' : 'false') + '">' +
+            '<span class="opt-code">' + v.code + '</span>' +
+            '<span class="opt-label">' + label + '<span class="opt-meta">' + meta + '</span></span>' +
+            (isSel ? '<span class="opt-check">✓</span>' : '') +
+            '</button>';
+        }
+        wrap.innerHTML = html;
+      }
+
+      /* ---------- Calendar ---------- */
+      function renderCalendar() {
+        var grid = document.getElementById('cal-grid');
+        var label = document.getElementById('cal-label');
+        if (!grid || !label) return;
+
+        var monthNames = currentLang === 'es'
+          ? ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre']
+          : ['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+        label.textContent = monthNames[cal.viewMonth] + ' ' + cal.viewYear;
+
+        var dayLabels = currentLang === 'es' ? ['D','L','M','M','J','V','S'] : ['S','M','T','W','T','F','S'];
+        var today = new Date();
+        var todayY = today.getFullYear();
+        var todayM = today.getMonth();
+        var todayD = today.getDate();
+        var sel = state.date;
+
+        var firstWeekday = new Date(cal.viewYear, cal.viewMonth, 1).getDay();
+        var daysInMonth = new Date(cal.viewYear, cal.viewMonth + 1, 0).getDate();
+        var daysInPrev = new Date(cal.viewYear, cal.viewMonth, 0).getDate();
+
+        var html = '';
+        for (var i = 0; i < dayLabels.length; i++) {
+          html += '<div class="cal-dow" aria-hidden="true">' + dayLabels[i] + '</div>';
+        }
+
+        for (var p = firstWeekday - 1; p >= 0; p--) {
+          var pd = daysInPrev - p;
+          html += '<button type="button" class="cal-day is-out" disabled tabindex="-1">' + pd + '</button>';
+        }
+
+        for (var d = 1; d <= daysInMonth; d++) {
+          var isToday = (cal.viewYear === todayY && cal.viewMonth === todayM && d === todayD);
+          var isSelected = !!(sel && sel.getFullYear() === cal.viewYear && sel.getMonth() === cal.viewMonth && sel.getDate() === d);
+          var cls = 'cal-day';
+          if (isToday) cls += ' is-today';
+          if (isSelected) cls += ' is-selected';
+          html += '<button type="button" class="' + cls + '" data-day="' + d + '" onclick="UvitaEngine.pickDay(' + cal.viewYear + ',' + cal.viewMonth + ',' + d + ')" aria-label="' + d + '">' + d + '</button>';
+        }
+
+        var totalCells = firstWeekday + daysInMonth;
+        var trailing = (7 - (totalCells % 7)) % 7;
+        for (var n = 1; n <= trailing; n++) {
+          html += '<button type="button" class="cal-day is-out" disabled tabindex="-1">' + n + '</button>';
+        }
+
+        grid.innerHTML = html;
+      }
+
+      function initCalendarView() {
+        var now = new Date();
+        cal.viewYear = now.getFullYear();
+        cal.viewMonth = now.getMonth();
+      }
+
+      /* ---------- Sheets ---------- */
+      function openSheet(id) {
+        closeAllSheets();
+        var sheet = document.getElementById(id);
+        var backdrop = document.getElementById('sm-overlay-backdrop');
+        if (!sheet || !backdrop) return;
+
+        if (id === 'sheet-dest') renderDestinationOptions();
+        if (id === 'sheet-vehicle') renderVehicleOptions();
+        if (id === 'sheet-date') renderCalendar();
+
+        backdrop.classList.add('is-open');
+        sheet.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeAllSheets() {
+        var sheets = document.querySelectorAll('.sm-portal-sheet.is-open');
+        for (var i = 0; i < sheets.length; i++) {
+          sheets[i].classList.remove('is-open');
+        }
+        var backdrop = document.getElementById('sm-overlay-backdrop');
+        if (backdrop) backdrop.classList.remove('is-open');
+        document.body.style.overflow = '';
+      }
+
+      /* ---------- Public Actions ---------- */
+      function setMode(mode) {
+        if (mode !== 'local' && mode !== 'airport') return;
+        state.mode = mode;
+        state.destination = DESTINATIONS[mode][0].id;
+        updateModeTabs();
+        updateBookingUI();
+        refreshWhatsAppLinks();
+      }
+
+      function pickDestination(id) {
+        var dest = getDest(id);
+        if (!dest) return;
+        state.destination = id;
+        updateBookingUI();
+        refreshWhatsAppLinks();
+        closeAllSheets();
+      }
+
+      function pickVehicle(id) {
+        var v = getVehicle(id);
+        if (!v) return;
+        state.vehicle = id;
+        updateBookingUI();
+        refreshWhatsAppLinks();
+        closeAllSheets();
+      }
+
+      function pickDay(y, m, d) {
+        state.date = new Date(y, m, d);
+        updateBookingUI();
+        refreshWhatsAppLinks();
+        closeAllSheets();
+      }
+
+      function pickToday() {
+        var now = new Date();
+        state.date = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        cal.viewYear = now.getFullYear();
+        cal.viewMonth = now.getMonth();
+        updateBookingUI();
+        refreshWhatsAppLinks();
+        closeAllSheets();
+      }
+
+      function clearDate() {
+        state.date = null;
+        updateBookingUI();
+        refreshWhatsAppLinks();
+        closeAllSheets();
+      }
+
+      function prevMonth() {
+        cal.viewMonth--;
+        if (cal.viewMonth < 0) { cal.viewMonth = 11; cal.viewYear--; }
+        renderCalendar();
+      }
+
+      function nextMonth() {
+        cal.viewMonth++;
+        if (cal.viewMonth > 11) { cal.viewMonth = 0; cal.viewYear++; }
+        renderCalendar();
+      }
+
+      /* ---------- Language ---------- */
+      function setLanguage(lang, persist) {
+        if (lang !== 'en' && lang !== 'es') return;
+        currentLang = lang;
+        if (persist) {
+          try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+        }
+        document.documentElement.lang = lang;
+        document.documentElement.setAttribute('data-lang', lang);
+        applyI18N();
+        updateToggle();
+        updateModeTabs();
+        updateBookingUI();
+        renderCalendar();
+        refreshWhatsAppLinks();
+      }
+
+      function detectLanguage() {
+        var stored = null;
+        try { stored = localStorage.getItem(LANG_KEY); } catch (e) {}
+        if (stored === 'en' || stored === 'es') return stored;
+        var nav = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+        if (nav.indexOf('es') === 0) return 'es';
+        return 'en';
+      }
+
+      /* ---------- Media Guard ---------- */
+      function initMediaGuard() {
+        var nodes = document.querySelectorAll('img, .media-guard');
+        for (var i = 0; i < nodes.length; i++) {
+          (function (el) {
+            el.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+            el.addEventListener('dragstart', function (e) { e.preventDefault(); });
+            el.addEventListener('selectstart', function (e) { e.preventDefault(); });
+          })(nodes[i]);
+        }
+      }
+
+      /* ---------- Reveal ---------- */
+      function initReveal() {
+        var els = document.querySelectorAll('.reveal');
+        if (!('IntersectionObserver' in window)) {
+          for (var i = 0; i < els.length; i++) els[i].classList.add('is-visible');
+          return;
+        }
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+        for (var j = 0; j < els.length; j++) io.observe(els[j]);
+      }
+
+      /* ---------- Global Events ---------- */
+      function initEvents() {
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') closeAllSheets();
+        });
+
+        var yearEl = document.getElementById('year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+        window.addEventListener('resize', function () {
+          if (window.innerWidth >= 768) {
+            document.body.style.overflow = document.querySelector('.sm-portal-sheet.is-open') ? 'hidden' : '';
+          }
+        });
+      }
+
+      /* ---------- Init ---------- */
+      function init() {
+        initCalendarView();
+        initMediaGuard();
+        initReveal();
+        initEvents();
+        setLanguage(detectLanguage(), false);
+        updateBookingUI();
+        renderCalendar();
+        refreshWhatsAppLinks();
+
+        try {
+          console.log(
+            '%c STUDIO MOGLI %c Engineered for TAXI UVITA 24HORAS & SHUTTLES — https://studiomogli.com ',
+            'background:#0E1A18;color:#C88A1E;font-weight:700;padding:4px 8px;border-radius:4px 0 0 4px;',
+            'background:#F5F2EB;color:#0E1A18;padding:4px 8px;border:1px solid #E5E0D5;border-radius:0 4px 4px 0;'
+          );
+        } catch (e) {}
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+
+      /* ---------- Public API ---------- */
+      return {
+        setLanguage: setLanguage,
+        setMode: setMode,
+        openSheet: openSheet,
+        closeAllSheets: closeAllSheets,
+        pickDestination: pickDestination,
+        pickVehicle: pickVehicle,
+        pickDay: pickDay,
+        pickToday: pickToday,
+        clearDate: clearDate,
+        prevMonth: prevMonth,
+        nextMonth: nextMonth
+      };
+    })();
+  </script>
+</body>
+</html>
