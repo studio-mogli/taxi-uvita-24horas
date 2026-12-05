@@ -1646,6 +1646,76 @@
 
     /* Hide horizontal overflow from any decorative elements */
     .overflow-safe { overflow: hidden; }
+
+    /* ============================================================
+   MOBILE FIX — Booking card pushed right
+   Paste right before  No HTML/JS changes needed.
+   ============================================================ */
+
+    /* 1. Stop the hero grid from expanding to the card's min-content width */
+    .hero-grid {
+      grid-template-columns: minmax(0, 1fr);
+      min-width: 0;
+      max-width: 100%;
+    }
+    @media (min-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      }
+    }
+    
+    /* 2. Let the booking card shrink inside the grid column */
+    .booking-card {
+      min-width: 0;
+      max-width: 100%;
+    }
+    
+    /* 3. Let the booking card's children shrink and wrap */
+    .booking-card > *,
+    .booking-head,
+    .booking-head > *,
+    .booking-card form,
+    .booking-card .field,
+    .booking-card .trigger,
+    .booking-card .trigger > *,
+    .booking-card .btn-wa,
+    .booking-card .booking-note {
+      min-width: 0;
+      max-width: 100%;
+    }
+    
+    .booking-card .trigger {
+      flex-wrap: wrap;
+      row-gap: 4px;
+    }
+    
+    .booking-card .trigger-text {
+      white-space: normal;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+    
+    .booking-card .btn-wa {
+      white-space: normal;
+      overflow-wrap: break-word;
+      word-break: break-word;
+      text-align: center;
+    }
+    
+    /* 4. Stop any fixed-width children from forcing the card wide */
+    .booking-card input,
+    .booking-card select,
+    .booking-card textarea {
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+    }
+    
+    /* 5. Root safety net */
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+}
   </style>
 </head>
 
